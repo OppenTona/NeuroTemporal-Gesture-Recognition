@@ -1,0 +1,25 @@
+{
+  "package_name": "CMP9783_DVSGesture_Assessment",
+  "package_version": "1.0.0",
+  "created_utc": "2026-11-06",
+  "source_archive": "DvsGesture.tar.gz",
+  "source_archive_md5": "8a5c71fb11e24e5ca5b11866ca6c00a1",
+  "source_url": "https://ibm.ent.box.com/s/3hiq58ww1pbbjrinh367ykfdf60xsfm8/folder/50167556794",
+  "source_license": "Creative Commons Attribution 4.0 International",
+  "samples": 1464,
+  "tensor_shape": [
+    40,
+    2,
+    64,
+    64
+  ],
+  "bin_width_ms": 50,
+  "maximum_observation_ms": 2000,
+  "partitions": {
+    "train": 924,
+    "validation": 252,
+    "test": 288
+  },
+  "manifest_sha256": "e2a914453dd57c0284fb4653c1e161b6326e6af6dfc0cccba8ff8afa5776fc24",
+  "scaling_sha256": "ea3854c401937b0b57cee5f306639186ef5adbe426ad5af1d43a25e84e48eb48"
+}

@@ -1,0 +1,10 @@
+numpy>=1.26,<3
+pandas>=2.1,<4
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+scikit-learn>=1.4,<2
+torch>=2.2,<3
+snntorch>=0.9,<1
+psutil>=5.9,<8
+tqdm>=4.66,<5
+jupyterlab>=4,<5

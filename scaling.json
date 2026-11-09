@@ -1,0 +1,14 @@
+{
+  "method": "per-polarity log1p with clipping and division by the training-only 99.5th percentile of non-zero counts",
+  "fit_partition": "train participants 01-18 only",
+  "percentile": 99.5,
+  "polarity_0_clip_count": 34,
+  "polarity_1_clip_count": 26,
+  "polarity_0_log_denominator": 3.5553480614894135,
+  "polarity_1_log_denominator": 3.295836866004329,
+  "output_range": [
+    0.0,
+    1.0
+  ],
+  "zero_preserved": true
+}
