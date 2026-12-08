@@ -1,0 +1,13 @@
+{
+  "name": "search_hybrid_final_seed2026",
+  "model": "hybrid",
+  "seed": 2026,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "loss": "final",
+  "epochs_run": 24,
+  "best_epoch": 19,
+  "best_validation_macro_f1": 0.9208171090584245,
+  "train_minutes": 57.23
+}

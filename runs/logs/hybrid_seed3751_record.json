@@ -1,0 +1,13 @@
+{
+  "name": "hybrid_seed3751",
+  "model": "hybrid",
+  "seed": 3751,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "loss": "allbin",
+  "epochs_run": 24,
+  "best_epoch": 19,
+  "best_validation_macro_f1": 0.9190049394500771,
+  "train_minutes": 56.64
+}

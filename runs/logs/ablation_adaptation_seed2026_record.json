@@ -1,0 +1,14 @@
+{
+  "name": "ablation_adaptation_seed2026",
+  "model": "hybrid",
+  "seed": 2026,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "loss": "allbin",
+  "adaptation": false,
+  "epochs_run": 14,
+  "best_epoch": 9,
+  "best_validation_macro_f1": 0.8728571212290248,
+  "train_minutes": 69.17
+}
