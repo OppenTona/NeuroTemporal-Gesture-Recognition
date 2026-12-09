@@ -1,5 +1,29 @@
 # CMP9783 Assessment 1: DVS Gesture teaching dataset
 
+## What is in this repository
+
+| Path | What it is |
+|---|---|
+| `31010038_CMP9783_A1.ipynb` | **Main notebook.** Data loading, conventional CNN baseline, hybrid CNN–SNN, training, early-decision, occlusion and ablation experiments, figures and final results. Start here. |
+| `Report_5.pdf` | **Written report** for Assessment 1 (Task 1 theory, Task 2 CNN vs hybrid SNN). |
+| `prepared_dvs_gesture/` | Prepared tensors, one `.npz` per recording: `train/` 924, `validation/` 252, `test/` 288 (1 464 in total). |
+| `dvs_gesture_split.csv` | Authoritative manifest: participant, partition, label, duration, tensor path and SHA-256 checksum for every sample. |
+| `scaling.json` | Per-polarity scaling parameters used to normalise the tensors. |
+| `package_manifest.json` | Release identity: version, sample counts, partition sizes, checksums of the manifest and scaling file. |
+| `verify_dataset.py` | Checks the tensors against the manifest and checksums before any experiment. |
+| `requirements.txt` | Python dependencies (PyTorch, snnTorch, scikit-learn, JupyterLab, …). |
+| `DATASET_CARD.md` | Dataset card: purpose, source, representation, protected split, appropriate uses, limitations and integrity. |
+| `runs/checkpoints/` | Trained weights: CNN and hybrid models for seeds 2026, 3751, 9783, two ablations (`ablation_adaptation`, `ablation_persistence`). |
+| `runs/checkpoints/search/` | Weights from the validation-only hyperparameter search (CNN learning rate × dropout, hybrid variants). |
+| `runs/logs/` | Per-run training history (`*_history.csv`) and run record (`*_record.json`), aggregated `results.json`, `memory_timeline.json` and `train_log.txt`. |
+| `runs/figures/` | Figures used in the report: data inspection, macro-F1 over time, early decisions, occlusion, confusion matrices, mechanism. |
+| `LICENSE` | MIT licence for the code in this repository. |
+| `LICENSE_IBM_DVS_GESTURE.txt` | CC BY 4.0 licence of the source IBM DVS Gesture dataset. |
+
+To reproduce: install `requirements.txt`, run `verify_dataset.py` (see *First use* below), then run `31010038_CMP9783_A1.ipynb` top to bottom. The saved checkpoints and logs in `runs/` are reused by the notebook when present, so training is skipped for runs that already exist.
+
+---
+
 This release contains the fixed teaching data and starter materials for Assessment Item 1. Use this copy for all reported experiments. Do not replace the participant split, reconstruct the tensors from another download, or use the held-out test partition during model development.
 
 ## First use
@@ -44,7 +68,7 @@ Counts were transformed with `log(1 + count)`. Each polarity was then clipped an
 
 ## Starter notebook
 
-`starter_notebook.ipynb` provides the protected data-loading workflow, inspection prompts, the required conventional CNN baseline and evaluation scaffolding. Cells labelled `ASSESSED WORK` require your own implementation, choices or interpretation. The notebook deliberately does not provide a completed hybrid spiking solution, final results or conclusions.
+The original `starter_notebook.ipynb` (not included here; its workflow is built into `31010038_CMP9783_A1.ipynb`) provided the protected data-loading workflow, inspection prompts, the required conventional CNN baseline and evaluation scaffolding. Cells labelled `ASSESSED WORK` required the student's own implementation, choices or interpretation; the starter deliberately did not provide a hybrid spiking solution, results or conclusions.
 
 ## Citation and licence
 
